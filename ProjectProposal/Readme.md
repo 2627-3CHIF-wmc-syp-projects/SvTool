@@ -6,13 +6,14 @@ Schüler:innen wählen ihre Schülervertretung digital, anonym und mit Ergebnis 
 
 ### 1.1. Ist-Situation
 
-An der HTL Leonding wählen jedes Jahr alle Schüler:innen die Schulsprecher:in und deren Stellvertreter:innen, die Schüler:innen jeder Fachabteilung zusätzlich ihre Abteilungssprecher:in (§ 59a Abs. 2 SchUG). Organisiert wird die Wahl von der Schülervertretung und der betreuenden Lehrperson (Wahlkommission).
+An der HTL Leonding wählen jedes Jahr alle Schüler:innen die Schulsprecher:in und deren Stellvertreter:innen, die Schüler:innen jeder Fachabteilung zusätzlich ihre Abteilungssprecher:in. Organisiert wird die Wahl von der Schülervertretung und der betreuenden Lehrperson.
 
 Am Wahltag teilen die Klassensprecher:innen Stimmzettel aus. Jede:r Schüler:in reiht bis zu sechs Kandidat:innen; Platz 1 bekommt 6 Punkte, Platz 2 bekommt 5 Punkte usw. Die Klassensprecher:innen sammeln die Zettel ein, die Wahlkommission zählt per Hand aus, und das Ergebnis wird per Gruppennachricht verkündet. Die Wahlprogramme der Kandidat:innen sind auf Plakate und Online-Beiträge verteilt.
 
 ### 1.2. Verbesserungspotenziale
 
-- **Aufwändige und fehleranfällige Auszählung:** Bei rund 1000 Schüler:innen mit je bis zu 6 Reihungen fallen pro Wahl bis zu 6000 Einträge an, mit der Abteilungssprecherwahl bis zu 12 000. Wenn das Ablesen, Umrechnen in Punkte und Eintragen pro Eintrag ca. 5 Sekunden dauert, sind das rund 17 Stunden reine Zählarbeit (12 000 × 5 s ≈ 16,7 h). Wenn eine zweite Person kontrolliert, sind es über 30 Personenstunden. Schon bei einer Fehlerquote von 0,5 % wären etwa 60 Einträge falsch übertragen. *(Schätzung; die Werte werden beim ersten Meilenstein mit der Wahlkommission abgeglichen.)*
+- **Aufwändige und fehleranfällige Auszählung:** Bei rund 1000 Schüler:innen mit je bis zu 6 Reihungen fallen pro Wahl bis zu 6000 Einträge an, mit der Abteilungssprecherwahl bis zu 12 000. Wenn das Ablesen, Umrechnen in Punkte und Eintragen pro Eintrag ca. 5 Sekunden dauert, sind das rund 17 Stunden reine Zählarbeit (12 000 × 5 s ≈ 16,7 h). Wenn eine zweite Person kontrolliert, sind es über 30 Personenstunden. Schon bei einer Fehlerquote von 0,5 % wären etwa 60 Einträge falsch übertragen. 
+
 - **Wenig Information:** Wer die Vorstellung verpasst, kann die Kandidat:innen kaum vergleichen.
 - **Begrenzte Beteiligung:** Wer am Wahltag fehlt, kann nicht wählen.
 
