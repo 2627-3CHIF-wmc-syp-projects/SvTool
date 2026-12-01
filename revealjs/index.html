@@ -1,23 +1,162 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Presentations with Markdown and reveal.js</title>
+  <title>SV-Wahltool</title>
   <link rel="stylesheet" href="node_modules/reveal.js/dist/reset.css">
   <link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css">
-  <!-- Theme: white, black, league, beige, night, serif, simple, solarized, moon, dracula, sky, blood -->
-  <link rel="stylesheet" href="node_modules/reveal.js/dist/theme/white.css">
-  <!-- Colours for code examples: monokai or zenburn -->
+  <link rel="stylesheet" href="node_modules/reveal.js/dist/theme/black.css">
   <link rel="stylesheet" href="node_modules/reveal.js/dist/plugin/highlight/monokai.css">
+  <!-- Fonts (without internet the system font is used) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
   <style>
-    /* two columns: <div class="columns"> with two <div> inside */
-    .reveal .columns {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1em;
-      align-items: center;
+    :root {
+      --bg: #070b1a;
+      --cyan: #22d3ee;
+      --violet: #a78bfa;
+      --pink: #f472b6;
+      --red: #fb7185;
+      --muted: #94a3b8;
+      --grad: linear-gradient(100deg, var(--cyan), var(--violet) 55%, var(--pink));
+
+      --r-background-color: var(--bg);
+      --r-main-font: 'Inter', system-ui, 'Segoe UI', sans-serif;
+      --r-main-color: #e2e8f0;
+      --r-heading-font: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+      --r-heading-color: #fff;
+      --r-heading-text-transform: none;
+      --r-heading-font-weight: 700;
+      --r-heading-letter-spacing: -0.02em;
+      --r-link-color: var(--cyan);
     }
+
+    /* background: dark with slowly moving colour glows */
+    .reveal-viewport {
+      background: var(--bg);
+      overflow: hidden;
+    }
+    .reveal-viewport::before,
+    .reveal-viewport::after {
+      content: "";
+      position: fixed;
+      width: 70vmax;
+      height: 70vmax;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.35;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .reveal-viewport::before {
+      background: radial-gradient(circle, #6d28d9, transparent 65%);
+      top: -30vmax; left: -20vmax;
+      animation: drift 18s ease-in-out infinite alternate;
+    }
+    .reveal-viewport::after {
+      background: radial-gradient(circle, #0891b2, transparent 65%);
+      bottom: -35vmax; right: -20vmax;
+      animation: drift 22s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes drift {
+      to { transform: translate(10vmax, 8vmax) scale(1.15); }
+    }
+    .reveal { z-index: 1; }
+
+    /* gradient headings */
+    .reveal h1, .reveal .grad {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .reveal h1 { font-size: 3.6em; line-height: 1.05; margin-bottom: 0.2em; }
+    .reveal h2 { font-size: 1.65em; }
+
+    /* title slide */
+    .reveal .tagline {
+      font-family: var(--r-heading-font);
+      font-size: 1.1em;
+      color: var(--muted);
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-bottom: 1.6em;
+    }
+    .reveal .team { display: flex; gap: 0.5em; justify-content: center; flex-wrap: wrap; }
+    .reveal .team span {
+      font-size: 0.55em;
+      padding: 0.35em 0.9em;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255,255,255,0.05);
+      color: #cbd5e1;
+    }
+
+    /* problem cards */
+    .reveal .problems {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.8em;
+      margin-top: 1em;
+      font-size: 0.7em;
+      line-height: 1.35;
+    }
+    .reveal .problems > div {
+      padding: 1.1em 0.9em;
+      border-radius: 24px;
+      background: linear-gradient(160deg, rgba(251,113,133,0.12), rgba(255,255,255,0.03));
+      border: 1px solid rgba(251,113,133,0.25);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+    .reveal .problems img {
+      height: 110px; display: block; margin: 0 auto 0.5em;
+      filter: drop-shadow(0 0 14px rgba(251,113,133,0.7));
+    }
+
+    /* solution slides */
+    .reveal .ask {
+      display: inline-block;
+      font-size: 0.6em;
+      font-weight: 600;
+      padding: 0.35em 1em;
+      border-radius: 999px;
+      color: var(--red);
+      background: rgba(251,113,133,0.1);
+      border: 1px solid rgba(251,113,133,0.35);
+      margin: 0 0 0.6em;
+    }
+    .reveal .badge {
+      width: 230px; height: 230px;
+      margin: 0 auto 0.4em;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      background: radial-gradient(circle at 30% 30%, rgba(34,211,238,0.25), rgba(167,139,250,0.12) 60%, transparent 75%);
+      border: 1px solid rgba(103,232,249,0.35);
+      box-shadow: 0 0 60px rgba(34,211,238,0.35), inset 0 0 40px rgba(167,139,250,0.2);
+    }
+    .reveal .badge img {
+      height: 120px; margin: 0;
+      filter: drop-shadow(0 0 12px rgba(34,211,238,0.9));
+    }
+    .reveal .sub { color: var(--muted); font-size: 0.75em; }
+
+    /* closing slide */
+    .reveal .claims {
+      font-family: var(--r-heading-font);
+      font-size: 1.5em;
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0.4em 0 1em;
+    }
+    .reveal .claims span { display: table; margin: 0 auto; }
+    .reveal .thanks { color: #fff; font-size: 1.1em; font-weight: 600; }
+
+    /* progress bar and slide number */
+    .reveal .progress { height: 4px; }
+    .reveal .progress span { background: var(--grad); }
+    .reveal .slide-number { background: transparent; color: var(--muted); font-family: var(--r-main-font); }
   </style>
 </head>
 <body>
@@ -41,6 +180,9 @@
     Reveal.initialize({
       hash: true,
       slideNumber: 'c/t',
+      transition: 'slide',
+      backgroundTransition: 'fade',
+      autoAnimateDuration: 0.7,
       plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealZoom]
     });
   </script>

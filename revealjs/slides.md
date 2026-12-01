@@ -1,91 +1,97 @@
-# Presentations with Markdown and reveal.js
+# SV-Wahltool
 
-Max Muster, 3CHIF
+<p class="tagline">Deine Stimme. Digital.</p>
 
----
-
-## Why slides as text?
-
-- Version control with git, just like source code <!-- .element: class="fragment" -->
-- Several people can work on it at the same time <!-- .element: class="fragment" -->
-- Code examples with syntax highlighting <!-- .element: class="fragment" -->
-- The result is a web page: runs in any browser <!-- .element: class="fragment" -->
+<div class="team"><span>Jakob Stieger</span><span>Lukas Auer</span><span>Fabian Vallant</span><span>Timo Quass</span></div>
 
 Note:
-These are speaker notes. Press S to open the speaker view.
+Kurz vorstellen, dann sofort zur Frage ans Publikum.
 
 ---
 
-## Vertical slides
+## Kennst du das?
 
-A line with `--` creates a sub-slide.
-
-Continue with the down arrow.
-
---
-
-## Code: Java
-
-```java [3]
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}
-```
-
---
-
-## Code: step by step
-
-```typescript [1|2|3]
-const numbers = [1, 2, 3, 4, 5];
-const sum = numbers.reduce((a, b) => a + b, 0);
-console.log('Sum:', sum);
-```
-
----
-
-## Image
-
-![Project management triangle](images/project-triangle.png) <!-- .element: style="height: 60vh" -->
-
----
-
-## Image and text side by side
-
-<div class="columns">
-<div>
-
-![Project management triangle](images/project-triangle.png)
-
-</div>
-<div>
-
-- Scope
-- Time
-- Resources
-
-If one corner changes, the others change with it.
-
-</div>
+<div class="problems">
+  <div class="fragment fade-up"><img src="images/icon-question.svg" alt="">Du wählst Kandidat:innen, die du kaum kennst</div>
+  <div class="fragment fade-up"><img src="images/icon-calendar-x.svg" alt="">Am Wahltag krank? Deine Stimme ist weg</div>
+  <div class="fragment fade-up"><img src="images/icon-hourglass.svg" alt="">Und dann: warten aufs Ergebnis</div>
 </div>
 
----
-
-## Table
-
-| Key | Effect |
-| --- | --- |
-| `F` | Full screen |
-| `S` | Speaker view with notes |
-| `O` or `Esc` | Slide overview |
-| `B` | Black screen |
+Note:
+EINSTIEG LIVE: "Hand hoch: Wer wusste bei der letzten SV-Wahl wirklich, wofür alle Kandidat:innen stehen?" – kurz warten.
+Dann: Die Vorstellung verpasst, die Plakate nur im Vorbeigehen gesehen. Wer am Wahltag gefehlt hat, durfte gar nicht mitwählen. Und danach werden über tausend Zettel per Hand ausgezählt.
 
 ---
 
-<!-- .slide: data-background-color="#1e3a5f" -->
+<!-- .slide: data-auto-animate -->
 
-## Thank you!
+<p class="ask" data-id="ask">Kandidat:innen kaum gekannt?</p>
 
-Questions?
+<div class="badge" data-id="badge"><img src="images/icon-program.svg" alt=""></div>
+
+## Alle Wahlprogramme <span class="grad">auf einen Blick</span>
+
+Note:
+Jede:r Kandidat:in hat ein eigenes Profil mit Wahlprogramm und den wichtigsten Punkten. So kann man vergleichen, auch wenn man die Vorstellung verpasst hat.
+
+---
+
+<!-- .slide: data-auto-animate -->
+
+<p class="ask" data-id="ask">Am Wahltag krank?</p>
+
+<div class="badge" data-id="badge"><img src="images/icon-phone.svg" alt=""></div>
+
+## Wählen <span class="grad">von überall</span>
+
+<p class="sub">mit dem Schulaccount, am Handy oder PC, über mehrere Tage</p>
+
+Note:
+Keine neuen Passwörter, man meldet sich einfach mit dem Schulaccount an. Weil die Wahl über mehrere Tage läuft, kann man auch wählen, wenn man an einem Tag fehlt.
+
+---
+
+<!-- .slide: data-auto-animate -->
+
+<p class="ask" data-id="ask">Und wer sieht, wen ich gewählt habe?</p>
+
+<div class="badge" data-id="badge"><img src="images/icon-lock.svg" alt=""></div>
+
+## <span class="grad">Niemand.</span>
+
+<p class="sub">anonym – und nur eine Stimme pro Person</p>
+
+Note:
+Anonym trotz Login: "Hat gewählt" und die Stimme werden getrennt gespeichert, niemand kann eine Stimme einer Person zuordnen. Wer schon gewählt hat, kann nicht noch einmal wählen.
+
+---
+
+<!-- .slide: data-auto-animate -->
+
+<p class="ask" data-id="ask">Warten aufs Ergebnis?</p>
+
+<div class="badge" data-id="badge"><img src="images/icon-chart.svg" alt=""></div>
+
+## Ergebnis <span class="grad">in 5 Minuten</span>
+
+<p class="sub">nach Wahlschluss – automatisch ausgezählt</p>
+
+Note:
+Keine Zettel, kein händisches Zählen. Das Ergebnis ist spätestens 5 Minuten nach Wahlschluss sichtbar.
+
+---
+
+<!-- .slide: data-transition="zoom" -->
+
+## So könnte die SV-Wahl aussehen:
+
+<div class="claims">
+  <span class="fragment fade-up grad">am Handy.</span>
+  <span class="fragment fade-up grad">anonym.</span>
+  <span class="fragment fade-up grad">in 5 Minuten ausgezählt.</span>
+</div>
+
+<p class="fragment thanks">Danke! Fragen?</p>
+
+Note:
+Schlusssatz langsam und betont sagen, Wort für Wort weiterklicken. Dann: "Unser Ziel: Wir testen das Tool in einer Testwahl mit einer Klasse." Kurze Pause, dann "Danke".

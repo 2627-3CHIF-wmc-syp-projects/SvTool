@@ -35,7 +35,7 @@ Am Wahltag teilen die Klassensprecher:innen Stimmzettel aus. Jede:r Schüler:in 
 
 Schüler:innen melden sich mit dem Schulaccount an, lesen Profile und Wahlprogramme und reihen bis zu sechs Kandidat:innen – für die Schulsprecherwahl und für ihre eigene Abteilung. Das System verhindert Doppelwahlen, ohne zu speichern, wer wen gewählt hat, und zählt automatisch aus. Ergebnis des Projekts ist ein in einer **Testwahl** erprobtes System.
 
-![Mindmap SV-Wahltool](docs/Mindmap.png)
+![Mindmap SV-Wahltool](../docs/mindmap.png)
 
 Die Zweige der Mindmap:
 
