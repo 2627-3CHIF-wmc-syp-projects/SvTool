@@ -10,7 +10,7 @@ An der HTL Leonding wählen jedes Jahr alle Schüler:innen die Schulsprecher:in,
 
 ### 1.2. Verbesserungspotenziale
 
-- **Aufwändige, fehleranfällige Auszählung:** Bei rund 1000 Schüler:innen fallen bis zu 12 000 Einträge an. Bei ca. 5 s pro Eintrag sind das rund 17 h Zählarbeit, mit Kontrolle über 30 Personenstunden; schon 0,5 % Fehlerquote ergibt ca. 60 falsche Einträge.
+- **Aufwändige, fehleranfällige Auszählung:** Bei rund 1000 Schüler:innen fallen bis zu 12 000 Einträge an. 
 - **Wenig Information:** Wahlprogramme sind auf Plakate und Online-Beiträge verstreut.
 - **Begrenzte Beteiligung:** Wer am Wahltag fehlt, kann nicht wählen.
 
@@ -23,13 +23,12 @@ An der HTL Leonding wählen jedes Jahr alle Schüler:innen die Schulsprecher:in,
 | Wahlkommission | intern          | Wenig Aufwand; korrektes Ergebnis                     |
 | Schulleitung   | intern          | Datenschutz; erlaubt die Testwahl                     |
 | Schul-IT       | intern          | Login über Schulaccounts; sicherer Betrieb            |
-| Eltern         | extern          | Schutz der Daten ihrer Kinder                         |
 
 ## 2. Zielsetzung
 
 ### 2.1. Ziele
 
-Schüler:innen melden sich mit dem Schulaccount an, vergleichen Profile und Wahlprogramme und reihen bis zu sechs Kandidat:innen. Das System verhindert Doppelwahlen, ohne zu speichern, wer wen gewählt hat, und zählt automatisch aus. Ergebnis ist ein in einer **Testwahl** erprobtes System.
+Schüler:innen melden sich mit dem Schulaccount an, vergleichen Profile und Wahlprogramme und reihen bis zu sechs Kandidat:innen. Das System verhindert Doppelwahlen, ohne zu speichern, wer wen gewählt hat, und zählt automatisch aus.
 
 ![Mindmap SV-Wahltool](../docs/mindmap.png)
 
@@ -79,16 +78,16 @@ Das Tool erspart die händische Auszählung, schützt das Wahlgeheimnis und gibt
 
 **Team:** Jakob Stieger, Lukas Auer, Fabian Vallant, Timo Quass – keine Kosten.
 
-| Meilenstein                                        | Datum      | Verantwortlich | Aufwand (h) |
-| -------------------------------------------------- | ---------- | -------------- | ----------- |
-| Antrag genehmigt; offene Fragen geklärt            | 18.12.2026 | Jakob Stieger  | 5–8         |
-| Login mit Schulaccount, Abteilung wird erkannt     | 29.01.2027 | Lukas Auer     | 25–35       |
-| Wahlzeitraum und Kandidaturen verwaltbar           | 19.02.2027 | Jakob Stieger  | 15–20       |
-| Kandidatenprofile mit Wahlprogramm                 | 19.03.2027 | Fabian Vallant | 20–25       |
-| Gereihte Stimmabgabe; Doppelwahl wird abgelehnt    | 16.04.2027 | Timo Quass     | 25–30       |
-| Auszählung und Ergebnisanzeige; Lasttest bestanden | 30.04.2027 | Lukas Auer     | 15–25       |
-| _Kann:_ Fragen-Funktion                            | 07.05.2027 | Fabian Vallant | 15–20       |
-| Testwahl durchgeführt; Testbericht liegt vor       | 21.05.2027 | Jakob Stieger  | 10–15       |
+| Meilenstein                                        | Datum      | Verantwortlich |
+| -------------------------------------------------- | ---------- | -------------- |
+| Antrag genehmigt; offene Fragen geklärt            | 18.12.2026 | Jakob Stieger  |
+| Login mit Schulaccount, Abteilung wird erkannt     | 29.01.2027 | Lukas Auer     |
+| Wahlzeitraum und Kandidaturen verwaltbar           | 19.02.2027 | Jakob Stieger  |
+| Kandidatenprofile mit Wahlprogramm                 | 19.03.2027 | Fabian Vallant |
+| Gereihte Stimmabgabe; Doppelwahl wird abgelehnt    | 16.04.2027 | Timo Quass     |
+| Auszählung und Ergebnisanzeige; Lasttest bestanden | 30.04.2027 | Lukas Auer     |
+| _Kann:_ Fragen-Funktion                            | 07.05.2027 | Fabian Vallant |
+| Testwahl durchgeführt; Testbericht liegt vor       | 21.05.2027 | Jakob Stieger  |
 
 ## 5. Technologie
 
@@ -96,7 +95,7 @@ Das Tool erspart die händische Auszählung, schützt das Wahlgeheimnis und gibt
 | --------- | --------------------------------------- | -------------------------------------------------- |
 | Plattform | Responsive Webanwendung                 | Ohne Installation auf Smartphone und Schul-PC      |
 | Frontend  | Angular                                 | Routing, HTTP-Client und Formular-Validierung      |
-| Backend   | NestJS (TypeScript)                     | Wahlregeln am Server; gleiche Sprache wie Frontend |
+| Backend   | Express                                 |                                                    |
 | Datenbank | SQLite                                  | Kein eigener Server; Transaktionen                 |
 | Login     | OpenID Connect mit Schul-Microsoft-365  | Bestehende Accounts, keine eigenen Passwörter      |
 | Betrieb   | Docker am Schulserver                   | Einfache Installation für die IT                   |
